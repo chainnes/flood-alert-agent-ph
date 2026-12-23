@@ -1,0 +1,1141 @@
+{
+  "type": "FeatureCollection",
+  "name": "sample_barangays",
+  "crs_note": "WGS84 lon/lat. SAMPLE / SYNTHETIC \u2014 not for operational use.",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.712,
+              17.592
+            ],
+            [
+              121.748,
+              17.592
+            ],
+            [
+              121.748,
+              17.628
+            ],
+            [
+              121.712,
+              17.628
+            ],
+            [
+              121.712,
+              17.592
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "cagayan-01",
+        "name": "Sample Centro",
+        "city": "Tuguegarao City",
+        "province": "Cagayan",
+        "basin_id": "cagayan",
+        "population": 18200,
+        "lon": 121.73,
+        "lat": 17.61,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.872,
+              17.131999999999998
+            ],
+            [
+              121.908,
+              17.131999999999998
+            ],
+            [
+              121.908,
+              17.168
+            ],
+            [
+              121.872,
+              17.168
+            ],
+            [
+              121.872,
+              17.131999999999998
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "cagayan-02",
+        "name": "Sample Riverside",
+        "city": "Ilagan City",
+        "province": "Isabela",
+        "basin_id": "cagayan",
+        "population": 9400,
+        "lon": 121.89,
+        "lat": 17.15,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.742,
+              17.622
+            ],
+            [
+              121.778,
+              17.622
+            ],
+            [
+              121.778,
+              17.658
+            ],
+            [
+              121.742,
+              17.658
+            ],
+            [
+              121.742,
+              17.622
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "cagayan-03",
+        "name": "Sample Floodplain",
+        "city": "Tuguegarao City",
+        "province": "Cagayan",
+        "basin_id": "cagayan",
+        "population": 12100,
+        "lon": 121.76,
+        "lat": 17.64,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.422,
+              17.432
+            ],
+            [
+              121.458,
+              17.432
+            ],
+            [
+              121.458,
+              17.468
+            ],
+            [
+              121.422,
+              17.468
+            ],
+            [
+              121.422,
+              17.432
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "cagayan-04",
+        "name": "Sample Upland",
+        "city": "Tabuk City",
+        "province": "Kalinga",
+        "basin_id": "cagayan",
+        "population": 4100,
+        "lon": 121.44,
+        "lat": 17.45,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.322,
+              16.022
+            ],
+            [
+              120.358,
+              16.022
+            ],
+            [
+              120.358,
+              16.058
+            ],
+            [
+              120.322,
+              16.058
+            ],
+            [
+              120.322,
+              16.022
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "agno-01",
+        "name": "Sample Delta",
+        "city": "Dagupan City",
+        "province": "Pangasinan",
+        "basin_id": "agno",
+        "population": 15600,
+        "lon": 120.34,
+        "lat": 16.04,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.212,
+              16.002
+            ],
+            [
+              120.248,
+              16.002
+            ],
+            [
+              120.248,
+              16.038
+            ],
+            [
+              120.212,
+              16.038
+            ],
+            [
+              120.212,
+              16.002
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "agno-02",
+        "name": "Sample Estuary",
+        "city": "Lingayen",
+        "province": "Pangasinan",
+        "basin_id": "agno",
+        "population": 8700,
+        "lon": 120.23,
+        "lat": 16.02,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.55199999999999,
+              15.962
+            ],
+            [
+              120.588,
+              15.962
+            ],
+            [
+              120.588,
+              15.998000000000001
+            ],
+            [
+              120.55199999999999,
+              15.998000000000001
+            ],
+            [
+              120.55199999999999,
+              15.962
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "agno-03",
+        "name": "Sample Midbasin",
+        "city": "Urdaneta City",
+        "province": "Pangasinan",
+        "basin_id": "agno",
+        "population": 11200,
+        "lon": 120.57,
+        "lat": 15.98,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.812,
+              15.072
+            ],
+            [
+              120.848,
+              15.072
+            ],
+            [
+              120.848,
+              15.108
+            ],
+            [
+              120.812,
+              15.108
+            ],
+            [
+              120.812,
+              15.072
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "pampanga-01",
+        "name": "Sample Candaba",
+        "city": "Candaba",
+        "province": "Pampanga",
+        "basin_id": "pampanga",
+        "population": 7800,
+        "lon": 120.83,
+        "lat": 15.09,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.752,
+              14.902
+            ],
+            [
+              120.788,
+              14.902
+            ],
+            [
+              120.788,
+              14.938
+            ],
+            [
+              120.752,
+              14.938
+            ],
+            [
+              120.752,
+              14.902
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "pampanga-02",
+        "name": "Sample Calumpit",
+        "city": "Calumpit",
+        "province": "Bulacan",
+        "basin_id": "pampanga",
+        "population": 13400,
+        "lon": 120.77,
+        "lat": 14.92,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.672,
+              15.011999999999999
+            ],
+            [
+              120.708,
+              15.011999999999999
+            ],
+            [
+              120.708,
+              15.048
+            ],
+            [
+              120.672,
+              15.048
+            ],
+            [
+              120.672,
+              15.011999999999999
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "pampanga-03",
+        "name": "Sample San Fernando",
+        "city": "San Fernando City",
+        "province": "Pampanga",
+        "basin_id": "pampanga",
+        "population": 16900,
+        "lon": 120.69,
+        "lat": 15.03,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.752,
+              15.132
+            ],
+            [
+              120.788,
+              15.132
+            ],
+            [
+              120.788,
+              15.168000000000001
+            ],
+            [
+              120.752,
+              15.168000000000001
+            ],
+            [
+              120.752,
+              15.132
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "pampanga-04",
+        "name": "Sample Arayat",
+        "city": "Arayat",
+        "province": "Pampanga",
+        "basin_id": "pampanga",
+        "population": 9100,
+        "lon": 120.77,
+        "lat": 15.15,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.082,
+              14.642
+            ],
+            [
+              121.118,
+              14.642
+            ],
+            [
+              121.118,
+              14.678
+            ],
+            [
+              121.082,
+              14.678
+            ],
+            [
+              121.082,
+              14.642
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "marikina-01",
+        "name": "Sample Tumana",
+        "city": "Marikina City",
+        "province": "Metro Manila",
+        "basin_id": "marikina",
+        "population": 22100,
+        "lon": 121.1,
+        "lat": 14.66,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.072,
+              14.622
+            ],
+            [
+              121.108,
+              14.622
+            ],
+            [
+              121.108,
+              14.658000000000001
+            ],
+            [
+              121.072,
+              14.658000000000001
+            ],
+            [
+              121.072,
+              14.622
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "marikina-02",
+        "name": "Sample Malanday",
+        "city": "Marikina City",
+        "province": "Metro Manila",
+        "basin_id": "marikina",
+        "population": 19800,
+        "lon": 121.09,
+        "lat": 14.64,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.062,
+              14.562
+            ],
+            [
+              121.098,
+              14.562
+            ],
+            [
+              121.098,
+              14.598
+            ],
+            [
+              121.062,
+              14.598
+            ],
+            [
+              121.062,
+              14.562
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "marikina-03",
+        "name": "Sample Rosario",
+        "city": "Pasig City",
+        "province": "Metro Manila",
+        "basin_id": "marikina",
+        "population": 17500,
+        "lon": 121.08,
+        "lat": 14.58,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.112,
+              14.542
+            ],
+            [
+              121.148,
+              14.542
+            ],
+            [
+              121.148,
+              14.578000000000001
+            ],
+            [
+              121.112,
+              14.578000000000001
+            ],
+            [
+              121.112,
+              14.542
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "marikina-04",
+        "name": "Sample Lakeshore",
+        "city": "Taytay",
+        "province": "Rizal",
+        "basin_id": "marikina",
+        "population": 14300,
+        "lon": 121.13,
+        "lat": 14.56,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              123.172,
+              13.601999999999999
+            ],
+            [
+              123.208,
+              13.601999999999999
+            ],
+            [
+              123.208,
+              13.638
+            ],
+            [
+              123.172,
+              13.638
+            ],
+            [
+              123.172,
+              13.601999999999999
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "bicol-01",
+        "name": "Sample Naga Centro",
+        "city": "Naga City",
+        "province": "Camarines Sur",
+        "basin_id": "bicol",
+        "population": 12800,
+        "lon": 123.19,
+        "lat": 13.62,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              123.262,
+              13.452
+            ],
+            [
+              123.298,
+              13.452
+            ],
+            [
+              123.298,
+              13.488000000000001
+            ],
+            [
+              123.262,
+              13.488000000000001
+            ],
+            [
+              123.262,
+              13.452
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "bicol-02",
+        "name": "Sample Bula",
+        "city": "Bula",
+        "province": "Camarines Sur",
+        "basin_id": "bicol",
+        "population": 6400,
+        "lon": 123.28,
+        "lat": 13.47,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              123.162,
+              13.511999999999999
+            ],
+            [
+              123.19800000000001,
+              13.511999999999999
+            ],
+            [
+              123.19800000000001,
+              13.548
+            ],
+            [
+              123.162,
+              13.548
+            ],
+            [
+              123.162,
+              13.511999999999999
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "bicol-03",
+        "name": "Sample Minalabac",
+        "city": "Minalabac",
+        "province": "Camarines Sur",
+        "basin_id": "bicol",
+        "population": 5200,
+        "lon": 123.18,
+        "lat": 13.53,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.642,
+              8.462
+            ],
+            [
+              124.678,
+              8.462
+            ],
+            [
+              124.678,
+              8.498000000000001
+            ],
+            [
+              124.642,
+              8.498000000000001
+            ],
+            [
+              124.642,
+              8.462
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "cdo-01",
+        "name": "Sample Carmen",
+        "city": "Cagayan de Oro City",
+        "province": "Misamis Oriental",
+        "basin_id": "cdo",
+        "population": 14700,
+        "lon": 124.66,
+        "lat": 8.48,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.622,
+              8.442
+            ],
+            [
+              124.658,
+              8.442
+            ],
+            [
+              124.658,
+              8.478000000000002
+            ],
+            [
+              124.622,
+              8.478000000000002
+            ],
+            [
+              124.622,
+              8.442
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "cdo-02",
+        "name": "Sample Macasandig",
+        "city": "Cagayan de Oro City",
+        "province": "Misamis Oriental",
+        "basin_id": "cdo",
+        "population": 11900,
+        "lon": 124.64,
+        "lat": 8.46,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.682,
+              8.382
+            ],
+            [
+              124.718,
+              8.382
+            ],
+            [
+              124.718,
+              8.418000000000001
+            ],
+            [
+              124.682,
+              8.418000000000001
+            ],
+            [
+              124.682,
+              8.382
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "cdo-03",
+        "name": "Sample Upland CDO",
+        "city": "Cagayan de Oro City",
+        "province": "Misamis Oriental",
+        "basin_id": "cdo",
+        "population": 4800,
+        "lon": 124.7,
+        "lat": 8.4,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              125.522,
+              8.931999999999999
+            ],
+            [
+              125.558,
+              8.931999999999999
+            ],
+            [
+              125.558,
+              8.968
+            ],
+            [
+              125.522,
+              8.968
+            ],
+            [
+              125.522,
+              8.931999999999999
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "agusan-01",
+        "name": "Sample Butuan",
+        "city": "Butuan City",
+        "province": "Agusan del Norte",
+        "basin_id": "agusan",
+        "population": 13200,
+        "lon": 125.54,
+        "lat": 8.95,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              125.502,
+              8.911999999999999
+            ],
+            [
+              125.538,
+              8.911999999999999
+            ],
+            [
+              125.538,
+              8.948
+            ],
+            [
+              125.502,
+              8.948
+            ],
+            [
+              125.502,
+              8.911999999999999
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "agusan-02",
+        "name": "Sample Libertad",
+        "city": "Butuan City",
+        "province": "Agusan del Norte",
+        "basin_id": "agusan",
+        "population": 8600,
+        "lon": 125.52,
+        "lat": 8.93,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              125.972,
+              8.161999999999999
+            ],
+            [
+              126.008,
+              8.161999999999999
+            ],
+            [
+              126.008,
+              8.198
+            ],
+            [
+              125.972,
+              8.198
+            ],
+            [
+              125.972,
+              8.161999999999999
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "agusan-03",
+        "name": "Sample Bunawan",
+        "city": "Bunawan",
+        "province": "Agusan del Sur",
+        "basin_id": "agusan",
+        "population": 3900,
+        "lon": 125.99,
+        "lat": 8.18,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.232,
+              7.202
+            ],
+            [
+              124.268,
+              7.202
+            ],
+            [
+              124.268,
+              7.2379999999999995
+            ],
+            [
+              124.232,
+              7.2379999999999995
+            ],
+            [
+              124.232,
+              7.202
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "mindanao-01",
+        "name": "Sample Cotabato",
+        "city": "Cotabato City",
+        "province": "Maguindanao del Norte",
+        "basin_id": "mindanao",
+        "population": 15100,
+        "lon": 124.25,
+        "lat": 7.22,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.202,
+              7.162
+            ],
+            [
+              124.238,
+              7.162
+            ],
+            [
+              124.238,
+              7.1979999999999995
+            ],
+            [
+              124.202,
+              7.1979999999999995
+            ],
+            [
+              124.202,
+              7.162
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "mindanao-02",
+        "name": "Sample Tamontaka",
+        "city": "Cotabato City",
+        "province": "Maguindanao del Norte",
+        "basin_id": "mindanao",
+        "population": 7300,
+        "lon": 124.22,
+        "lat": 7.18,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.482,
+              7.0120000000000005
+            ],
+            [
+              124.518,
+              7.0120000000000005
+            ],
+            [
+              124.518,
+              7.048
+            ],
+            [
+              124.482,
+              7.048
+            ],
+            [
+              124.482,
+              7.0120000000000005
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "barangay_id": "mindanao-03",
+        "name": "Sample Datu Piang",
+        "city": "Datu Piang",
+        "province": "Maguindanao del Sur",
+        "basin_id": "mindanao",
+        "population": 6100,
+        "lon": 124.5,
+        "lat": 7.03,
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    }
+  ]
+}

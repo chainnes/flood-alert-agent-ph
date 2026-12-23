@@ -1,0 +1,6 @@
+{
+  "type": "FeatureCollection",
+  "name": "flood_extent_dry_watch",
+  "crs_note": "WGS84 lon/lat. SAMPLE / SYNTHETIC \u2014 not for operational use.",
+  "features": []
+}

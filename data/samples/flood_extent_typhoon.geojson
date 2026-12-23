@@ -1,0 +1,195 @@
+{
+  "type": "FeatureCollection",
+  "name": "flood_extent_typhoon",
+  "crs_note": "WGS84 lon/lat. SAMPLE / SYNTHETIC \u2014 not for operational use.",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.6,
+              17.412
+            ],
+            [
+              121.726,
+              17.28
+            ],
+            [
+              121.924,
+              17.368
+            ],
+            [
+              121.96000000000001,
+              17.544
+            ],
+            [
+              121.816,
+              17.72
+            ],
+            [
+              121.654,
+              17.61
+            ],
+            [
+              121.6,
+              17.412
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "extent_id": "typhoon_northeast-cagayan",
+        "basin_id": "cagayan",
+        "name": "Cagayan floodplain sample extent",
+        "scenario_id": "typhoon_northeast",
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC",
+        "method_note": "Inspired by NASA ARSET optical/SAR flood mapping: inundation polygons derived here from synthetic scenario extents."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              123.08,
+              13.502
+            ],
+            [
+              123.178,
+              13.430000000000001
+            ],
+            [
+              123.332,
+              13.478000000000002
+            ],
+            [
+              123.36,
+              13.574
+            ],
+            [
+              123.248,
+              13.67
+            ],
+            [
+              123.122,
+              13.610000000000001
+            ],
+            [
+              123.08,
+              13.502
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "extent_id": "typhoon_northeast-bicol",
+        "basin_id": "bicol",
+        "name": "Bicol floodplain sample extent",
+        "scenario_id": "typhoon_northeast",
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC",
+        "method_note": "Inspired by NASA ARSET optical/SAR flood mapping: inundation polygons derived here from synthetic scenario extents."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              125.44000000000001,
+              8.9
+            ],
+            [
+              125.51,
+              8.84
+            ],
+            [
+              125.62,
+              8.879999999999999
+            ],
+            [
+              125.64,
+              8.959999999999999
+            ],
+            [
+              125.56,
+              9.04
+            ],
+            [
+              125.47000000000001,
+              8.99
+            ],
+            [
+              125.44000000000001,
+              8.9
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "extent_id": "typhoon_northeast-agusan",
+        "basin_id": "agusan",
+        "name": "Agusan lower basin sample extent",
+        "scenario_id": "typhoon_northeast",
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC",
+        "method_note": "Inspired by NASA ARSET optical/SAR flood mapping: inundation polygons derived here from synthetic scenario extents."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.05,
+              14.606000000000002
+            ],
+            [
+              121.085,
+              14.57
+            ],
+            [
+              121.14,
+              14.594000000000001
+            ],
+            [
+              121.14999999999999,
+              14.642000000000001
+            ],
+            [
+              121.11,
+              14.690000000000001
+            ],
+            [
+              121.065,
+              14.66
+            ],
+            [
+              121.05,
+              14.606000000000002
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "extent_id": "typhoon_northeast-marikina",
+        "basin_id": "marikina",
+        "name": "Marikina corridor sample extent",
+        "scenario_id": "typhoon_northeast",
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC",
+        "method_note": "Inspired by NASA ARSET optical/SAR flood mapping: inundation polygons derived here from synthetic scenario extents."
+      }
+    }
+  ]
+}

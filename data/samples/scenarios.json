@@ -1,0 +1,32 @@
+{
+  "disclaimer": "All rainfall, basin, barangay, and flood-extent values in this folder are synthetic samples for the Flood Alert Agent PH MVP. They are not official warnings.",
+  "scenarios": [
+    {
+      "scenario_id": "dry_watch",
+      "title": "Dry-season watch",
+      "summary": "Low rainfall across sample basins. Used as a baseline monitoring run.",
+      "observed_at": "2026-03-12T08:00:00+08:00",
+      "rainfall_file": "rainfall_dry_watch.json",
+      "flood_extent_file": "flood_extent_dry_watch.geojson",
+      "sample": true
+    },
+    {
+      "scenario_id": "habagat_southwest_monsoon",
+      "title": "Habagat southwest monsoon",
+      "summary": "Persistent monsoon rainfall over western Luzon with expanding floodplain inundation in Pampanga, Agno, and Metro Manila sample barangays.",
+      "observed_at": "2026-08-18T14:00:00+08:00",
+      "rainfall_file": "rainfall_habagat_southwest_monsoon.json",
+      "flood_extent_file": "flood_extent_habagat.geojson",
+      "sample": true
+    },
+    {
+      "scenario_id": "typhoon_northeast",
+      "title": "Typhoon rainfall, northeast corridor",
+      "summary": "Extreme 24-hour rainfall over Cagayan Valley, Bicol, and eastern Mindanao sample basins, with widespread flood-extent overlap.",
+      "observed_at": "2026-11-04T05:00:00+08:00",
+      "rainfall_file": "rainfall_typhoon_northeast.json",
+      "flood_extent_file": "flood_extent_typhoon.geojson",
+      "sample": true
+    }
+  ]
+}
