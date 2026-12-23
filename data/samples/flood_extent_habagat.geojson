@@ -1,0 +1,148 @@
+{
+  "type": "FeatureCollection",
+  "name": "flood_extent_habagat",
+  "crs_note": "WGS84 lon/lat. SAMPLE / SYNTHETIC \u2014 not for operational use.",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.62,
+              14.964
+            ],
+            [
+              120.732,
+              14.879999999999999
+            ],
+            [
+              120.908,
+              14.936
+            ],
+            [
+              120.94,
+              15.048
+            ],
+            [
+              120.812,
+              15.16
+            ],
+            [
+              120.668,
+              15.09
+            ],
+            [
+              120.62,
+              14.964
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "extent_id": "habagat_southwest_monsoon-pampanga",
+        "basin_id": "pampanga",
+        "name": "Pampanga floodplain sample extent",
+        "scenario_id": "habagat_southwest_monsoon",
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC",
+        "method_note": "Inspired by NASA ARSET optical/SAR flood mapping: inundation polygons derived here from synthetic scenario extents."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              120.19999999999999,
+              15.998000000000001
+            ],
+            [
+              120.28399999999999,
+              15.950000000000001
+            ],
+            [
+              120.416,
+              15.982000000000001
+            ],
+            [
+              120.44,
+              16.046
+            ],
+            [
+              120.344,
+              16.11
+            ],
+            [
+              120.23599999999999,
+              16.07
+            ],
+            [
+              120.19999999999999,
+              15.998000000000001
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "extent_id": "habagat_southwest_monsoon-agno",
+        "basin_id": "agno",
+        "name": "Agno delta sample extent",
+        "scenario_id": "habagat_southwest_monsoon",
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC",
+        "method_note": "Inspired by NASA ARSET optical/SAR flood mapping: inundation polygons derived here from synthetic scenario extents."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              121.03999999999999,
+              14.612
+            ],
+            [
+              121.082,
+              14.57
+            ],
+            [
+              121.148,
+              14.598
+            ],
+            [
+              121.16,
+              14.654
+            ],
+            [
+              121.112,
+              14.71
+            ],
+            [
+              121.05799999999999,
+              14.675
+            ],
+            [
+              121.03999999999999,
+              14.612
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "extent_id": "habagat_southwest_monsoon-marikina",
+        "basin_id": "marikina",
+        "name": "Marikina riverside sample extent",
+        "scenario_id": "habagat_southwest_monsoon",
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC",
+        "method_note": "Inspired by NASA ARSET optical/SAR flood mapping: inundation polygons derived here from synthetic scenario extents."
+      }
+    }
+  ]
+}

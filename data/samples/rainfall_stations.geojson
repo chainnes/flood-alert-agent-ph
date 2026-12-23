@@ -1,0 +1,211 @@
+{
+  "type": "FeatureCollection",
+  "name": "sample_rainfall_stations",
+  "crs_note": "WGS84 lon/lat. SAMPLE / SYNTHETIC \u2014 not for operational use.",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.73,
+          17.61
+        ]
+      },
+      "properties": {
+        "station_id": "st-tuguegarao",
+        "name": "Sample Tuguegarao Gauge",
+        "basin_id": "cagayan",
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.89,
+          17.15
+        ]
+      },
+      "properties": {
+        "station_id": "st-ilagan",
+        "name": "Sample Ilagan Gauge",
+        "basin_id": "cagayan",
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.34,
+          16.04
+        ]
+      },
+      "properties": {
+        "station_id": "st-dagupan",
+        "name": "Sample Dagupan Gauge",
+        "basin_id": "agno",
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.57,
+          15.98
+        ]
+      },
+      "properties": {
+        "station_id": "st-urdaneta",
+        "name": "Sample Urdaneta Gauge",
+        "basin_id": "agno",
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.83,
+          15.09
+        ]
+      },
+      "properties": {
+        "station_id": "st-candaba",
+        "name": "Sample Candaba Gauge",
+        "basin_id": "pampanga",
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.77,
+          14.92
+        ]
+      },
+      "properties": {
+        "station_id": "st-calumpit",
+        "name": "Sample Calumpit Gauge",
+        "basin_id": "pampanga",
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.04,
+          14.65
+        ]
+      },
+      "properties": {
+        "station_id": "st-science-garden",
+        "name": "Sample Science Garden Gauge",
+        "basin_id": "marikina",
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.1,
+          14.66
+        ]
+      },
+      "properties": {
+        "station_id": "st-marikina",
+        "name": "Sample Marikina Gauge",
+        "basin_id": "marikina",
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.19,
+          13.62
+        ]
+      },
+      "properties": {
+        "station_id": "st-naga",
+        "name": "Sample Naga Gauge",
+        "basin_id": "bicol",
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.65,
+          8.48
+        ]
+      },
+      "properties": {
+        "station_id": "st-cdo",
+        "name": "Sample CDO Gauge",
+        "basin_id": "cdo",
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.54,
+          8.95
+        ]
+      },
+      "properties": {
+        "station_id": "st-butuan",
+        "name": "Sample Butuan Gauge",
+        "basin_id": "agusan",
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.25,
+          7.22
+        ]
+      },
+      "properties": {
+        "station_id": "st-cotabato",
+        "name": "Sample Cotabato Gauge",
+        "basin_id": "mindanao",
+        "sample": true,
+        "label": "SAMPLE / SYNTHETIC"
+      }
+    }
+  ]
+}
