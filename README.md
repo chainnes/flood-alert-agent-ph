@@ -144,3 +144,68 @@ Leaflet and OpenStreetMap tiles load from public CDNs. No map API key is require
 ## Disclaimer
 
 Flood Alert Agent PH in this repository is a demonstration MVP. Sample geometries are simplified, rainfall totals are invented, and advisories are not official warnings. Do not use this build for life-safety decisions.
+
+---
+
+## Portfolio summary
+
+**Flood Alert Agent PH** is listed on [charlenecordero.com/portfolio](https://charlenecordero.com/portfolio) under **GIS & Remote Sensing**.
+
+A SAR satellite flood monitoring and automated alert workflow for Philippine communities.
+
+- **Portfolio status:** Concept
+- **Live demo:** None published yet
+- **Portfolio tags:** SAR, Remote sensing, Alerts, n8n
+- **Note:** The portfolio lists this project as a concept. Any code in this repository is an early prototype or related groundwork, not a finished product.
+
+## Features
+
+- Flood monitoring pipeline on labeled sample scenarios
+- Risk scoring
+- Advisory agent
+- n8n workflow hooks
+
+## Tech stack
+
+- SAR
+- Remote sensing
+- Alerts
+- n8n
+
+## Usage
+
+1. Run one pipeline scenario.
+2. Open the map to see risk and advisories.
+
+## Project structure
+
+Top-level files and folders:
+
+```
+.github/
+.gitignore
+README.md
+app.py
+data/
+flood_alert/
+frontend/
+pytest.ini
+requirements.txt
+scripts/
+sql/
+tests/
+```
+
+## Roadmap
+
+- Connect real SAR satellite inputs
+- Automated alerts for communities
+- Public demo deployment
+
+## License
+
+No license file is included yet. Until one is added, all rights are reserved by the author. Ask before reusing the code or content.
+
+## Author
+
+Charlene Cordero — [charlenecordero.com](https://charlenecordero.com) · [Portfolio](https://charlenecordero.com/portfolio) · GitHub [@chainnes](https://github.com/chainnes)
